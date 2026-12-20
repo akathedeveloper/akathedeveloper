@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="60" viewBox="0 0 1120 60" role="img" aria-label="Beat yesterday. Ship reliable AI.">
+  <title>Beat yesterday — ship reliable AI</title>
+  <defs>
+    <linearGradient id="tickGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.5" stop-color="#A3E635"/>
+      <stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="fadeL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#05070D"/>
+      <stop offset="1" stop-color="#05070D" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeR" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#05070D"/>
+      <stop offset="1" stop-color="#05070D" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+  </style>
+
+  <rect width="1120" height="60" fill="#05070D"/>
+  <path d="M0 1H1120" stroke="#16202F"/>
+  <path d="M0 59H1120" stroke="#16202F"/>
+
+  <g>
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-1120 0" dur="24s" repeatCount="indefinite"/>
+    <text class="mono" x="0" y="38" font-size="15" letter-spacing="5" fill="url(#tickGrad)" opacity="0.9" textLength="1120" lengthAdjust="spacingAndGlyphs">BEAT YESTERDAY  ✦  SHIP RELIABLE AI  ✦  RAG · LLM · MCP  ✦  GO · PYTHON · REACT  ✦  KAFKA · GRAPH DB  ✦</text>
+    <text class="mono" x="1120" y="38" font-size="15" letter-spacing="5" fill="url(#tickGrad)" opacity="0.9" textLength="1120" lengthAdjust="spacingAndGlyphs">BEAT YESTERDAY  ✦  SHIP RELIABLE AI  ✦  RAG · LLM · MCP  ✦  GO · PYTHON · REACT  ✦  KAFKA · GRAPH DB  ✦</text>
+  </g>
+
+  <rect x="0" y="0" width="90" height="60" fill="url(#fadeL)"/>
+  <rect x="1030" y="0" width="90" height="60" fill="url(#fadeR)"/>
+</svg>

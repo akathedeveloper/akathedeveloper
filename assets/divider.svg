@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="28" viewBox="0 0 1120 28" role="img" aria-label="section divider">
+  <defs>
+    <linearGradient id="pulse" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 14H500" stroke="#16202F"/>
+  <path d="M620 14H1120" stroke="#16202F"/>
+  <path d="M560 8L566 14L560 20L554 14Z" fill="#0A0F18" stroke="#22D3EE" stroke-opacity="0.7"/>
+  <circle cx="560" cy="14" r="2" fill="#A3E635">
+    <animate attributeName="opacity" values="1;0.2;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <rect x="-120" y="13.2" width="120" height="1.6" fill="url(#pulse)">
+    <animate attributeName="x" values="-120;1120" dur="7s" repeatCount="indefinite"/>
+  </rect>
+</svg>

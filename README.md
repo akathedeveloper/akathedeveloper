@@ -1,119 +1,135 @@
-![Header](./src/header_.png)
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&center=true&vCenter=true&width=1000&height=100&font=40&lines=Hi+there+👋,+I+am+Adhiraj+Singh;Open+Source+Contributor;+I+love+leveraging+tech+to+solve+realworld+complex+problems;+Full+Stack+Developer+proficient+in+React,+Next.js,+Spring+Boot,+Node.js;+Experienced+with+AWS,+Docker,+and+DevOps;+Solved+300%2B+questions+on+LeetCode;+Enthusiast+in+Machine+Learning+and+AI)](https://git.io/typing-svg)
-
-
-
-<h3 align="left">Languages and Tools:</h3>
-
-- Backend
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,nodejs,py,spring,flask,fastapi,express" />
-  </a>
-</p>
-
-- Frontend
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux,tailwind,materialui" />
-  </a>
-</p>
-
-- Database
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql" />
-  </a>
-</p>
-
-- Cloud Servers
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=azure,aws,gcp,firebase,cloudflare" />
-  </a>
-</p>
-
-- Tools
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,docker,figma,idea,vscode,postman,linux" />
-  </a>
-</p>
-
-### 📈 GitHub Activity Graph:
-
-<!-- Green snake -->
-![GitHub activity graph](https://raw.githubusercontent.com/BEPb/BEPb/output/github-contribution-grid-snake.svg)
-
- <p align="center">
-<a href="https://github.com/akathedeveloper">
-
-   <img align="center" src="https://github-readme-stats.vercel.app/api?username=akathedeveloper&show_icons=true&line_height=30&rank_icon=github&show=discussions_answered&theme=algolia" alt="Adhiraj's github stats"/>
-
-</a>
-
-<br/>
-
-</p >
-
-<details open align="center">
-  <summary>📈 More Stats</summary>
-  <br>
- 
 <p align="center">
-<div align="center">
- <a href="https://github.com/akathedeveloper"> 
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akathedeveloper&theme=algolia" width="100%" /> </br></br>
+  <img src="./assets/hero.svg" alt="Adhiraj Singh — SDE-1 at Produktiv.ai" width="100%" />
+</p>
 
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=akathedeveloper&theme=algolia" width="31%" align="left"/>
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=akathedeveloper&theme=algolia" width="31%" align="right" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=akathedeveloper&theme=algolia" width="31%" align="center" title="🦉 Night owl" />  
-</br></br>
- </a>
-<a href="https://github.com/akathedeveloper"> 
- <img src="./profile-3d-contrib/profile-night-view.svg" alt="Contribution sts" width="%" /></br></br>
-  </a> 
-  
- [![Adhiraj's github streak](https://github-readme-streak-stats.herokuapp.com/?user=akathedeveloper&theme=algolia&card_width=1000)](https://github.com/akathedeveloper) </br></br>
-[![𝚐𝚒𝚝𝚑𝚞𝚋 𝚐𝚛𝚊𝚙𝚑](https://github-readme-activity-graph.vercel.app/graph?username=akathedeveloper&theme=react-dark&hide_border=true&area=true&bg_color=01102d&color=6eb9f2&line=41c350&point=ffffff)](https://github.com/akathedeveloper) </br>
-[![𝚝𝚛𝚘𝚙𝚑𝚢](https://github-profile-trophy.vercel.app/?username=akathedeveloper&column=8&margin-w=20&margin-h=20&no-frame=true&theme=algolia&title=Stars,Followers,MultiLanguage,Repositories,Organizations,Commits,PullRequest,Issues)](https://github.com/akathedeveloper) 
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/akathedeveloper/"><img src="https://img.shields.io/badge/LINKEDIN-0A0E17?style=for-the-badge&amp;logo=linkedin&amp;logoColor=22D3EE" alt="LinkedIn" /></a>
+  <a href="https://akathedeveloper.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-0A0E17?style=for-the-badge&amp;logo=vercel&amp;logoColor=A3E635" alt="Portfolio" /></a>
+  <a href="https://github.com/akathedeveloper"><img src="https://img.shields.io/badge/GITHUB-0A0E17?style=for-the-badge&amp;logo=github&amp;logoColor=F472B6" alt="GitHub" /></a>
+  <a href="mailto:adhirajsingh735@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0A0E17?style=for-the-badge&amp;logo=gmail&amp;logoColor=FBBF24" alt="Email" /></a>
+</p>
 
-<!-- Dark snake -->
-![GitHub activity graph (dark)](https://raw.githubusercontent.com/BEPb/BEPb/output/github-contribution-grid-snake-dark.svg)
+<h2 align="center">⟨ 00 · BOOT SEQUENCE ⟩</h2>
 
-## 🏅 My LeetCode Badges
+```console
+akathedeveloper@produktiv:~$ ./init --profile
 
-### 🔥 Streak Badges  
-<img src="https://assets.leetcode.com/static_assets/marketing/500.gif" height="80" width="80"/> <img src="https://assets.leetcode.com/static_assets/marketing/365_new.gif" height="80" width="80"/> 
+  [ OK ] identity      Adhiraj Singh
+  [ OK ] role          SDE-1 @ Produktiv.ai
+  [ OK ] focus         AI governance · RAG/LLM · MCP
+  [ OK ] stack         Go · Python · React · Kafka · Graph DB
+  [ OK ] base          Jaipur, Rajasthan, IN
+  [ OK ] education     B.Tech CSE · JK Lakshmipat University
+  [ OK ] principle     Beat yesterday.
 
-### 📅 Annual Badges  
-<img src="https://assets.leetcode.com/static_assets/marketing/2024.gif" height="80" width="80"/> <img src="https://assets.leetcode.com/static_assets/marketing/2025.gif" height="80" width="80"/>
-<img src="https://assets.leetcode.com/static_assets/marketing/2025.gif" height="80" width="80"/> <img src="https://assets.leetcode.com/static_assets/marketing/2025.gif" height="80" width="80"/>
+akathedeveloper@produktiv:~$ ./status --live
+  ● ONLINE — shipping AI systems that survive production.
+```
 
-### 🎯 2025 Streak Badges
-<img src="https://assets.leetcode.com/static_assets/others/200.gif" height="80" width="80"/> <img src="https://assets.leetcode.com/static_assets/others/25100.gif" height="80" width="80"/> <img src="https://assets.leetcode.com/static_assets/others/2550.gif" height="80" width="80"/>
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
-### 🎯 2024 Streak Badges
-<img src="https://assets.leetcode.com/static_assets/marketing/2024-200.gif" height="80" width="80"/> <img src="https://assets.leetcode.com/static_assets/marketing/2024-100.gif" height="80" width="80"/> <img src="https://assets.leetcode.com/static_assets/marketing/2024-50.gif" height="80" width="80"/>
+<h2 align="center">⟨ 01 · IDENTITY ⟩</h2>
 
-### 🎯 2023 Streak Badges
-<img src="https://assets.leetcode.com/static_assets/marketing/2023-50.gif" height="80" width="80"/>
+I build AI systems that hold up outside the demo. My work sits where backend engineering meets applied AI — retrieval pipelines, LLM orchestration, AI governance, and the full-stack surfaces that make them usable. I care about the unglamorous parts: retrieval quality, evaluation, guardrails, latency, and the interfaces that earn trust. Simple, scalable, practical. Pick the trade-off, ship it, measure it, beat yesterday.
 
----
+| `FIELD` | `VALUE` |
+|:---|:---|
+| `ROLE` | **SDE-1 @ Produktiv.ai** |
+| `FOCUS` | AI governance · RAG/LLM · Model Context Protocol |
+| `BASE` | Jaipur, Rajasthan, India |
+| `EDUCATION` | B.Tech CSE · JK Lakshmipat University · 2022 – 2026 |
+| `CURRENTLY` | Making production LLM systems observable, governed, dependable |
+| `PRINCIPLE` | **Beat yesterday.** |
 
-### 📆 Monthly Badges  
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
-#### 2024  
-<img src="https://leetcode.com/static/images/badges/2024/gif/2024-03.gif" height="80" width="80"/> <img src="https://leetcode.com/static/images/badges/2024/gif/2024-04.gif" height="80" width="80"/> <img src="https://leetcode.com/static/images/badges/2024/gif/2024-05.gif" height="80" width="80"/> <img src="https://leetcode.com/static/images/badges/2024/gif/2024-06.gif" height="80" width="80"/> <img src="https://leetcode.com/static/images/badges/2024/gif/2024-07.gif" height="80" width="80"/> <img src="https://leetcode.com/static/images/badges/2024/gif/2024-08.gif" height="80" width="80"/> <img src="https://leetcode.com/static/images/badges/2024/gif/2024-09.gif" height="80" width="80"/> <img src="https://leetcode.com/static/images/badges/2024/gif/2024-10.gif" height="80" width="80"/> <img src="https://leetcode.com/static/images/badges/2024/gif/2024-11.gif" height="80" width="80"/> <img src="https://leetcode.com/static/images/badges/2024/gif/2024-12.gif" height="80" width="80"/>
+<h2 align="center">⟨ 02 · CORE ARCHITECTURE ⟩</h2>
 
-#### 2025  
-<img src="https://assets.leetcode.com/static_assets/marketing/202501.gif" height="80" width="80"/> <img src="https://assets.leetcode.com/static_assets/marketing/202502.gif" height="80" width="80"/> <img src="https://assets.leetcode.com/static_assets/marketing/202503.gif" height="80" width="80"/> <img src="https://assets.leetcode.com/static_assets/marketing/202504.gif" height="80" width="80"/> <img src="https://assets.leetcode.com/static_assets/marketing/202505.gif" height="80" width="80"/> <img src="https://assets.leetcode.com/static_assets/marketing/202506.gif" height="80" width="80"/> <img src="https://assets.leetcode.com/static_assets/marketing/202507.gif" height="80" width="80"/> <img src="https://assets.leetcode.com/static_assets/marketing/202508.gif" height="80" width="80"/> <img src="https://assets.leetcode.com/static_assets/marketing/202509.gif" height="80" width="80"/><img src="https://assets.leetcode.com/static_assets/marketing/202510.gif" height="80" width="80"/><img src="https://assets.leetcode.com/static_assets/marketing/202511.gif" height="80" width="80"/>
+<p align="center">
+  <img src="./assets/stack.svg" alt="Core architecture: intelligence, infrastructure, interface" width="100%" />
+</p>
 
+<p align="center">
+  <kbd>MCP</kbd> <kbd>RAG</kbd> <kbd>LLM Evals</kbd> <kbd>Kafka</kbd> <kbd>Graph DB</kbd> <kbd>Go</kbd> <kbd>Python</kbd> <kbd>React</kbd> <kbd>AWS</kbd> <kbd>Docker</kbd>
+</p>
 
+<p align="center"><sub>Currently going deep on agentic tooling, graph-backed retrieval, and governance that scales with the model.</sub></p>
 
-<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more!</b> :)</em>
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
-<br>
-<p align="right" > Created with 🧡 by <a href="">Adhiraj Singh</a></p>
+<h2 align="center">⟨ 03 · TELEMETRY ⟩</h2>
+
+<table align="center">
+  <tr>
+    <td align="center"><h3>300+</h3><sub>LEETCODE SOLVED</sub></td>
+    <td align="center"><h3>2×</h3><sub>HACKATHON PODIUM</sub></td>
+    <td align="center"><h3>91.97%</h3><sub>BEST MODEL ACCURACY</sub></td>
+    <td align="center"><h3>₹50K</h3><sub>COMPETITION PRIZE</sub></td>
+  </tr>
+</table>
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=akathedeveloper&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0A0E17&amp;title_color=22D3EE&amp;icon_color=A3E635&amp;text_color=C9D1D9&amp;rank_icon=github&amp;include_all_commits=true&amp;count_private=true" alt="GitHub stats" />
+  <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akathedeveloper&amp;layout=compact&amp;hide_border=true&amp;bg_color=0A0E17&amp;title_color=22D3EE&amp;text_color=C9D1D9&amp;langs_count=8" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img width="92%" src="https://streak-stats.demolab.com?user=akathedeveloper&amp;hide_border=true&amp;background=0A0E17&amp;stroke=1B2638&amp;ring=22D3EE&amp;fire=A3E635&amp;currStreakNum=FFFFFF&amp;currStreakLabel=22D3EE&amp;sideNums=FFFFFF&amp;sideLabels=C9D1D9&amp;dates=64748B" alt="Contribution streak" />
+</p>
+
+<p align="center">
+  <img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akathedeveloper&amp;theme=github_dark" alt="Contribution summary" />
+</p>
+
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
+
+<h2 align="center">⟨ 04 · MISSION LOG ⟩</h2>
+
+| `PERIOD` | `ROLE` | `SYSTEM` | `IMPACT` |
+|:---|:---|:---|:---|
+| `2026.01 → NOW` | **SDE Intern → SDE-1** | Produktiv.ai | AI governance · RAG/LLM systems in production |
+| `2024.07 → 2025.12` | Teaching Assistant | JK Lakshmipat University | Built DSA + CP curriculum, ran coding contests, mentored students |
+| `2025.07 → 2025.10` | Open Source Contributor → Project Admin | GirlScript Summer of Code | Contributed to and led open-source work |
+| `2025.08 → 2025.10` | AI Intern | Infosys Springboard | Artificial intelligence internship · remote |
+| `2025.06 → 2025.07` | AI Intern | Edunet Foundation | CNN waste classifier · 91.97% EfficientNetB0 · Gradio on Hugging Face Spaces |
+| `2025.05 → 2025.07` | Data Science Intern | Celebal Technologies | Streamlit ML/NLP apps at 95%+ accuracy · TubeGPT RAG with LangChain + Gemini Flash |
+| `2024.05 → 2024.07` | Associate Software Intern | Brudite | VoIP platform · AWS Lambda compiler with ECR · QA and Linux ops |
+
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
+
+<h2 align="center">⟨ 05 · PAYLOADS ⟩</h2>
+
+| `ID` | `SYSTEM` | `STACK` | `RESULT` |
+|:---:|:---|:---|:---|
+| `01` | **TubeGPT** | LangChain · Gemini Flash · vector search | RAG-based YouTube Q&A over video content |
+| `02` | **Waste Classifier** | EfficientNetB0 · transfer learning · Gradio | 91.97% accuracy · live on Hugging Face Spaces |
+| `03` | **AI Digital Twin** | applied AI · rapid prototyping | 🥇 1st place · HackCrux (GDG LNMIIT) |
+| `04` | **Fintech Invoicing Platform** | full-stack · fintech | 🥉 3rd place · Formidium Hackathon · ₹50,000 |
+| `05` | **AI Governance @ Produktiv** | Go · Python · RAG · evals | Production LLM systems that stay reliable |
+
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
+
+<h2 align="center">⟨ 06 · TROPHIES ⟩</h2>
+
+| `SIGNAL` | `DETAIL` |
+|:---:|:---|
+| 🥇 | **1st Place** — HackCrux (LNMIIT GDG) · AI Digital Twin |
+| 🥉 | **3rd Place** — Formidium Hackathon · ₹50,000 · fintech invoicing platform |
+| 📜 | **Certifications** — Meta Front-End Developer · MERN Full-Stack · Migrating to the AWS Cloud · HackCrux LOR |
+
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
+
+<h2 align="center">⟨ 07 · UPLINK ⟩</h2>
+
+| `CHANNEL` | `ENDPOINT` |
+|:---|:---|
+| `EMAIL` | [adhirajsingh735@gmail.com](mailto:adhirajsingh735@gmail.com) |
+| `LINKEDIN` | [linkedin.com/in/akathedeveloper](https://www.linkedin.com/in/akathedeveloper/) |
+| `PORTFOLIO` | [akathedeveloper.vercel.app](https://akathedeveloper.vercel.app/) |
+| `GITHUB` | [github.com/akathedeveloper](https://github.com/akathedeveloper) |
+
+<p align="center"><sub>Open to conversations about applied AI, AI governance, and backend systems that scale.<br/>If you're building something thoughtful, my inbox is open.</sub></p>
+
+<p align="center"><img src="./assets/ticker.svg" width="100%" alt="Beat yesterday · Ship reliable AI" /></p>
+
+<p align="center"><sub>⟨ built from scratch · no template · beat yesterday ⟩</sub></p>
