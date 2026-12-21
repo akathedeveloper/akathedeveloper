@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/multiverse.svg" alt="Adhiraj Singh — five variants, one principle: AI Systems Engineer, SDE-1 at Produktiv.ai" width="100%" />
+  <img src="./assets/arcade.svg" alt="Adhiraj Singh — Player 1: AI Systems Engineer, SDE-1 at Produktiv.ai" width="100%" />
 </p>
 
 <p align="center">
