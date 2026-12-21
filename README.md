@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/arcade.svg" alt="Adhiraj Singh — Player 1: AI Systems Engineer, SDE-1 at Produktiv.ai" width="100%" />
+  <img src="./assets/neural-core.svg" alt="Adhiraj Singh — AKA-1 neural processor wired to Docker, Kubernetes, LLM/RAG and MCP/Kafka" width="100%" />
 </p>
 
 <p align="center">

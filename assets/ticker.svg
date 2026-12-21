@@ -26,8 +26,8 @@
 
   <g>
     <animateTransform attributeName="transform" type="translate" from="0 0" to="-1120 0" dur="24s" repeatCount="indefinite"/>
-    <text class="mono" x="0" y="38" font-size="15" letter-spacing="5" fill="url(#tickGrad)" opacity="0.9" textLength="1120" lengthAdjust="spacingAndGlyphs">BEAT YESTERDAY  ✦  SHIP RELIABLE AI  ✦  RAG · LLM · MCP  ✦  GO · PYTHON · REACT  ✦  KAFKA · GRAPH DB  ✦</text>
-    <text class="mono" x="1120" y="38" font-size="15" letter-spacing="5" fill="url(#tickGrad)" opacity="0.9" textLength="1120" lengthAdjust="spacingAndGlyphs">BEAT YESTERDAY  ✦  SHIP RELIABLE AI  ✦  RAG · LLM · MCP  ✦  GO · PYTHON · REACT  ✦  KAFKA · GRAPH DB  ✦</text>
+    <text class="mono" x="0" y="38" font-size="15" letter-spacing="5" fill="url(#tickGrad)" opacity="0.9" textLength="1120" lengthAdjust="spacingAndGlyphs">BEAT YESTERDAY  ✦  SHIP RELIABLE AI  ✦  RAG · LLM · MCP  ✦  GO · PYTHON · REACT  ✦  DOCKER · KUBERNETES  ✦</text>
+    <text class="mono" x="1120" y="38" font-size="15" letter-spacing="5" fill="url(#tickGrad)" opacity="0.9" textLength="1120" lengthAdjust="spacingAndGlyphs">BEAT YESTERDAY  ✦  SHIP RELIABLE AI  ✦  RAG · LLM · MCP  ✦  GO · PYTHON · REACT  ✦  DOCKER · KUBERNETES  ✦</text>
   </g>
 
   <rect x="0" y="0" width="90" height="60" fill="url(#fadeL)"/>
