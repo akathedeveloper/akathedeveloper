@@ -393,7 +393,7 @@
     <text x="108" y="738.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#05070D">1</text>
     <text x="150" y="698" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="700" letter-spacing="2" fill="#FBBF24">1ST PLACE</text>
     <text x="150" y="724" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="800" letter-spacing="0.8" fill="#E6EDF3">HACKCRUX</text>
-    <text x="150" y="744" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.2" letter-spacing="1.1" fill="#8A99AD">GDN LNMIIT</text>
+    <text x="150" y="744" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.2" letter-spacing="1.1" fill="#8A99AD">LNMIIT</text>
     <rect x="150" y="754" width="152" height="22" rx="5" fill="#FBBF24" fill-opacity="0.1" stroke="#FBBF24" stroke-opacity="0.4"/>
     <text x="162" y="768.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="7.5" letter-spacing="1.2" fill="#FBBF24">AI DIGITAL TWIN</text>
     <!-- sparkles -->
