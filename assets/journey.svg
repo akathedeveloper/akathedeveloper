@@ -1,0 +1,670 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="880" viewBox="0 0 1120 880" role="img" aria-label="Adhiraj Singh — journey timeline: B.Tech, internships, open source, teaching assistant, SDE-1 at Produktiv.ai, hackathon wins and 900+ LeetCode problems">
+  <title>Adhiraj Singh — The Journey</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070D"/>
+      <stop offset="0.55" stop-color="#070B14"/>
+      <stop offset="1" stop-color="#0A1020"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E6EDF3"/>
+      <stop offset="0.45" stop-color="#7DD3FC"/>
+      <stop offset="1" stop-color="#A3E635"/>
+    </linearGradient>
+    <linearGradient id="busGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.35" stop-color="#A3E635"/>
+      <stop offset="0.7" stop-color="#F472B6"/>
+      <stop offset="1" stop-color="#FBBF24"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FEF08A"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="bronzeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FDBA74"/>
+      <stop offset="1" stop-color="#C2410C"/>
+    </linearGradient>
+    <linearGradient id="lcGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A3E635"/>
+      <stop offset="0.6" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#7DD3FC"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B1220" stop-opacity="0.65"/>
+      <stop offset="0.45" stop-color="#080D17" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="barFrame" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.5" stop-color="#A3E635"/>
+      <stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowMagenta" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#F472B6" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#F472B6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGold" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FBBF24" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#FBBF24" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#101A2B" stroke-width="1"/>
+    </pattern>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.7" fill="#16263C"/>
+    </pattern>
+    <linearGradient id="scanMove" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#22D3EE" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="vig" cx="50%" cy="48%" r="78%">
+      <stop offset="0.6" stop-color="#05070D" stop-opacity="0"/>
+      <stop offset="1" stop-color="#05070D" stop-opacity="0.5"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1120" height="880" fill="url(#bg)"/>
+  <rect width="1120" height="880" fill="url(#grid)" opacity="0.45"/>
+  <rect width="1120" height="880" fill="url(#dots)" opacity="0.55"/>
+  <ellipse cx="220" cy="360" rx="380" ry="260" fill="url(#glowCyan)"/>
+  <ellipse cx="940" cy="700" rx="360" ry="220" fill="url(#glowGold)"/>
+  <ellipse cx="640" cy="240" rx="300" ry="180" fill="url(#glowMagenta)"/>
+
+  <g opacity="0.85"><path d="M48 160 H430 L446 176 H640 L656 160 H1072" fill="none" stroke="#0D1A2C" stroke-width="1.1"/><circle cx="48" cy="160" r="2.4" fill="#081120" stroke="#1C3350" stroke-width="1"/><circle cx="1072" cy="160" r="2.4" fill="#081120" stroke="#1C3350" stroke-width="1"/><path d="M48 165 H430 L446 181 H640 L656 165 H1072" fill="none" stroke="#0D1A2C" stroke-width="1.1"/><circle cx="48" cy="165" r="2.4" fill="#081120" stroke="#1C3350" stroke-width="1"/><circle cx="1072" cy="165" r="2.4" fill="#081120" stroke="#1C3350" stroke-width="1"/><path d="M48 170 H430 L446 186 H640 L656 170 H1072" fill="none" stroke="#0D1A2C" stroke-width="1.1"/><circle cx="48" cy="170" r="2.4" fill="#081120" stroke="#1C3350" stroke-width="1"/><circle cx="1072" cy="170" r="2.4" fill="#081120" stroke="#1C3350" stroke-width="1"/><path d="M36 816 H1084" stroke="#0D1A2C" stroke-width="1.2" fill="none"/><path d="M36 824 H1084" stroke="#0D1A2C" stroke-width="1.2" fill="none"/><path d="M30 182 V810" stroke="#0D1A2C" stroke-width="1.2" fill="none"/><path d="M1090 182 V810" stroke="#0D1A2C" stroke-width="1.2" fill="none"/><path d="M180 214 L196 230 L196 262" fill="none" stroke="#0D1A2C" stroke-width="1.2"/><circle cx="180" cy="214" r="2.5" fill="#081120" stroke="#1C3350" stroke-width="1"/><circle cx="196" cy="262" r="2.5" fill="#081120" stroke="#1C3350" stroke-width="1"/><path d="M300 182 L300 186" fill="none" stroke="#0D1A2C" stroke-width="1.2"/><circle cx="300" cy="182" r="2.5" fill="#081120" stroke="#1C3350" stroke-width="1"/><circle cx="300" cy="186" r="2.5" fill="#081120" stroke="#1C3350" stroke-width="1"/><path d="M60 320 L60 372" fill="none" stroke="#0D1A2C" stroke-width="1.2"/><circle cx="60" cy="320" r="2.5" fill="#081120" stroke="#1C3350" stroke-width="1"/><circle cx="60" cy="372" r="2.5" fill="#081120" stroke="#1C3350" stroke-width="1"/><path d="M1060 320 L1060 372" fill="none" stroke="#0D1A2C" stroke-width="1.2"/><circle cx="1060" cy="320" r="2.5" fill="#081120" stroke="#1C3350" stroke-width="1"/><circle cx="1060" cy="372" r="2.5" fill="#081120" stroke="#1C3350" stroke-width="1"/><path d="M520 186 L520 196" fill="none" stroke="#0D1A2C" stroke-width="1.2"/><circle cx="520" cy="186" r="2.5" fill="#081120" stroke="#1C3350" stroke-width="1"/><circle cx="520" cy="196" r="2.5" fill="#081120" stroke="#1C3350" stroke-width="1"/><path d="M700 552 L700 566 L720 580" fill="none" stroke="#0D1A2C" stroke-width="1.2"/><circle cx="700" cy="552" r="2.5" fill="#081120" stroke="#1C3350" stroke-width="1"/><circle cx="720" cy="580" r="2.5" fill="#081120" stroke="#1C3350" stroke-width="1"/><path d="M300 552 L300 568 L320 580" fill="none" stroke="#0D1A2C" stroke-width="1.2"/><circle cx="300" cy="552" r="2.5" fill="#081120" stroke="#1C3350" stroke-width="1"/><circle cx="320" cy="580" r="2.5" fill="#081120" stroke="#1C3350" stroke-width="1"/><path d="M60 470 L44 486 L44 540" fill="none" stroke="#0D1A2C" stroke-width="1.2"/><circle cx="60" cy="470" r="2.5" fill="#081120" stroke="#1C3350" stroke-width="1"/><circle cx="44" cy="540" r="2.5" fill="#081120" stroke="#1C3350" stroke-width="1"/><path d="M1064 470 L1080 486 L1080 540" fill="none" stroke="#0D1A2C" stroke-width="1.2"/><circle cx="1064" cy="470" r="2.5" fill="#081120" stroke="#1C3350" stroke-width="1"/><circle cx="1080" cy="540" r="2.5" fill="#081120" stroke="#1C3350" stroke-width="1"/><path d="M340 828 L372 828 L388 812" fill="none" stroke="#0D1A2C" stroke-width="1.2"/><circle cx="340" cy="828" r="2.5" fill="#081120" stroke="#1C3350" stroke-width="1"/><circle cx="388" cy="812" r="2.5" fill="#081120" stroke="#1C3350" stroke-width="1"/><path d="M760 828 L792 828 L808 812" fill="none" stroke="#0D1A2C" stroke-width="1.2"/><circle cx="760" cy="828" r="2.5" fill="#081120" stroke="#1C3350" stroke-width="1"/><circle cx="808" cy="812" r="2.5" fill="#081120" stroke="#1C3350" stroke-width="1"/></g>
+  <circle cx="1089" cy="476" r="1.6" fill="#F472B6" opacity="0.25"><animate attributeName="opacity" values="0.25;0.05;0.25" dur="5.3s" repeatCount="indefinite"/></circle><circle cx="589" cy="164" r="1.2" fill="#A3E635" opacity="0.55"><animate attributeName="opacity" values="0.55;0.05;0.55" dur="6.4s" repeatCount="indefinite"/></circle><circle cx="879" cy="310" r="2" fill="#F472B6" opacity="0.25"><animate attributeName="opacity" values="0.25;0.05;0.25" dur="6.4s" repeatCount="indefinite"/></circle><circle cx="147" cy="195" r="1.2" fill="#A3E635" opacity="0.4"><animate attributeName="opacity" values="0.4;0.05;0.4" dur="4.1s" repeatCount="indefinite"/></circle><circle cx="272" cy="784" r="2" fill="#22D3EE" opacity="0.4"><animate attributeName="opacity" values="0.4;0.05;0.4" dur="5.3s" repeatCount="indefinite"/></circle><circle cx="187" cy="571" r="1.6" fill="#A3E635" opacity="0.55"><animate attributeName="opacity" values="0.55;0.05;0.55" dur="6.4s" repeatCount="indefinite"/></circle><circle cx="708" cy="70" r="1.6" fill="#F472B6" opacity="0.55"><animate attributeName="opacity" values="0.55;0.05;0.55" dur="3.2s" repeatCount="indefinite"/></circle><circle cx="746" cy="103" r="1.6" fill="#F472B6" opacity="0.4"><animate attributeName="opacity" values="0.4;0.05;0.4" dur="3.2s" repeatCount="indefinite"/></circle><circle cx="509" cy="171" r="2" fill="#A3E635" opacity="0.55"><animate attributeName="opacity" values="0.55;0.05;0.55" dur="4.1s" repeatCount="indefinite"/></circle><circle cx="756" cy="111" r="1.6" fill="#22D3EE" opacity="0.25"><animate attributeName="opacity" values="0.25;0.05;0.25" dur="5.3s" repeatCount="indefinite"/></circle><circle cx="285" cy="308" r="2" fill="#F472B6" opacity="0.4"><animate attributeName="opacity" values="0.4;0.05;0.4" dur="5.3s" repeatCount="indefinite"/></circle><circle cx="369" cy="392" r="1.2" fill="#F472B6" opacity="0.25"><animate attributeName="opacity" values="0.25;0.05;0.25" dur="5.3s" repeatCount="indefinite"/></circle><circle cx="123" cy="408" r="1.2" fill="#FBBF24" opacity="0.4"><animate attributeName="opacity" values="0.4;0.05;0.4" dur="5.3s" repeatCount="indefinite"/></circle><circle cx="130" cy="798" r="1.2" fill="#F472B6" opacity="0.25"><animate attributeName="opacity" values="0.25;0.05;0.25" dur="5.3s" repeatCount="indefinite"/></circle><circle cx="1013" cy="73" r="2" fill="#A3E635" opacity="0.4"><animate attributeName="opacity" values="0.4;0.05;0.4" dur="6.4s" repeatCount="indefinite"/></circle><circle cx="821" cy="239" r="1.2" fill="#F472B6" opacity="0.55"><animate attributeName="opacity" values="0.55;0.05;0.55" dur="4.1s" repeatCount="indefinite"/></circle><circle cx="246" cy="269" r="1.2" fill="#F472B6" opacity="0.4"><animate attributeName="opacity" values="0.4;0.05;0.4" dur="5.3s" repeatCount="indefinite"/></circle><circle cx="121" cy="217" r="1.6" fill="#22D3EE" opacity="0.4"><animate attributeName="opacity" values="0.4;0.05;0.4" dur="5.3s" repeatCount="indefinite"/></circle><circle cx="846" cy="543" r="1.2" fill="#22D3EE" opacity="0.25"><animate attributeName="opacity" values="0.25;0.05;0.25" dur="4.1s" repeatCount="indefinite"/></circle><circle cx="563" cy="641" r="1.2" fill="#F472B6" opacity="0.55"><animate attributeName="opacity" values="0.55;0.05;0.55" dur="3.2s" repeatCount="indefinite"/></circle><circle cx="1016" cy="652" r="1.6" fill="#FBBF24" opacity="0.55"><animate attributeName="opacity" values="0.55;0.05;0.55" dur="4.1s" repeatCount="indefinite"/></circle><circle cx="855" cy="580" r="2" fill="#FBBF24" opacity="0.4"><animate attributeName="opacity" values="0.4;0.05;0.4" dur="3.2s" repeatCount="indefinite"/></circle><circle cx="467" cy="286" r="1.6" fill="#F472B6" opacity="0.4"><animate attributeName="opacity" values="0.4;0.05;0.4" dur="4.1s" repeatCount="indefinite"/></circle><circle cx="78" cy="814" r="2" fill="#FBBF24" opacity="0.4"><animate attributeName="opacity" values="0.4;0.05;0.4" dur="3.2s" repeatCount="indefinite"/></circle><circle cx="366" cy="621" r="1.2" fill="#F472B6" opacity="0.25"><animate attributeName="opacity" values="0.25;0.05;0.25" dur="5.3s" repeatCount="indefinite"/></circle><circle cx="452" cy="362" r="1.6" fill="#F472B6" opacity="0.55"><animate attributeName="opacity" values="0.55;0.05;0.55" dur="6.4s" repeatCount="indefinite"/></circle><circle cx="211" cy="583" r="1.2" fill="#22D3EE" opacity="0.55"><animate attributeName="opacity" values="0.55;0.05;0.55" dur="4.1s" repeatCount="indefinite"/></circle><circle cx="386" cy="512" r="1.6" fill="#FBBF24" opacity="0.55"><animate attributeName="opacity" values="0.55;0.05;0.55" dur="4.1s" repeatCount="indefinite"/></circle><circle cx="992" cy="515" r="1.2" fill="#F472B6" opacity="0.25"><animate attributeName="opacity" values="0.25;0.05;0.25" dur="5.3s" repeatCount="indefinite"/></circle><circle cx="36" cy="530" r="1.6" fill="#F472B6" opacity="0.25"><animate attributeName="opacity" values="0.25;0.05;0.25" dur="4.1s" repeatCount="indefinite"/></circle><circle cx="567" cy="152" r="2" fill="#22D3EE" opacity="0.25"><animate attributeName="opacity" values="0.25;0.05;0.25" dur="3.2s" repeatCount="indefinite"/></circle><circle cx="986" cy="779" r="1.6" fill="#A3E635" opacity="0.25"><animate attributeName="opacity" values="0.25;0.05;0.25" dur="3.2s" repeatCount="indefinite"/></circle><circle cx="952" cy="601" r="1.2" fill="#22D3EE" opacity="0.25"><animate attributeName="opacity" values="0.25;0.05;0.25" dur="6.4s" repeatCount="indefinite"/></circle><circle cx="896" cy="111" r="2" fill="#22D3EE" opacity="0.55"><animate attributeName="opacity" values="0.55;0.05;0.55" dur="4.1s" repeatCount="indefinite"/></circle>
+
+  <!-- HUD frame -->
+  <rect x="0.5" y="0.5" width="1119" height="879" fill="none" stroke="#141E2E"/>
+  <path d="M24 42V24h18" fill="none" stroke="#22D3EE" stroke-opacity="0.45"/>
+  <path d="M1096 24h-18v18" fill="none" stroke="#22D3EE" stroke-opacity="0.45"/>
+  <path d="M24 838v18h18" fill="none" stroke="#22D3EE" stroke-opacity="0.45"/>
+  <path d="M1096 856h-18v-18" fill="none" stroke="#22D3EE" stroke-opacity="0.45"/>
+
+  <!-- top bar -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="2.4">
+    <text x="48" y="30" fill="#5B6B80">AKA-1 // JOURNEY LOG</text>
+    <text x="560" y="30" text-anchor="middle" fill="#7D8B9E" letter-spacing="4">◆ SIGNAL PATH ◆</text>
+    <text x="1072" y="30" text-anchor="end"><tspan fill="#22D3EE">SYS ONLINE</tspan><tspan dx="12" fill="#5B6B80">CREDIT 01</tspan></text>
+  </g>
+  <path d="M48 44H1072" stroke="#16202F"/>
+  <rect x="48" y="43" width="240" height="1.6" fill="url(#barFrame)" opacity="0.7"/>
+
+  <!-- header -->
+  <g>
+    <g opacity="0.85">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 2 -1; -3 1; 1 0; 0 0" keyTimes="0;0.2;0.45;0.7;1" dur="6s" repeatCount="indefinite"/>
+      <text x="48" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-0.8" fill="#F472B6" opacity="0.30" transform="translate(3,-2)">THE JOURNEY</text>
+      <text x="48" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-0.8" fill="#22D3EE" opacity="0.30" transform="translate(-3,2)">THE JOURNEY</text>
+    </g>
+    <text x="48" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-0.8" fill="url(#nameGrad)">THE JOURNEY</text>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="end">
+    <text x="1072" y="84" font-size="15" letter-spacing="2.6" fill="#22D3EE">2022 → 2026</text>
+    <text x="1072" y="106" font-size="10" letter-spacing="1.8" fill="#8A99AD">INTERNSHIPS · OPEN SOURCE · HACKS</text>
+    <text x="1072" y="126" font-size="9.5" letter-spacing="1.8" fill="#5B6B80">900+ LEETCODE · BEAT YESTERDAY</text>
+  </g>
+  <path d="M48 146H1072" stroke="#16202F"/>
+  <text x="48" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="7.5" letter-spacing="1.8" fill="#3F4C60">SIGNAL BUS // 2022 → 2026 · 8 NODES</text>
+
+  <!-- timeline bus + connectors -->
+  
+  <path d="M36 372 H1084" stroke="#1B2E47" stroke-width="6" stroke-linecap="round" opacity="0.45"/>
+  <path d="M36 372 H1084" stroke="url(#busGrad)" stroke-width="2.6" stroke-linecap="round" opacity="0.9"/>
+  <path d="M48 367 V377 M1072 367 V377" stroke="#2B4566" stroke-width="1.2"/>
+  <path d="M40 372 l6 -6 l6 6 l-6 6 Z" fill="#0A0F18" stroke="#22D3EE" stroke-opacity="0.7"/>
+  <path d="M1074 372 l6 -6 l6 6 l-6 6 Z" fill="#0A0F18" stroke="#A3E635" stroke-opacity="0.7"/>
+  <circle r="3.4" fill="#22D3EE" opacity="0">
+    <animateMotion path="M40 372 H1080" dur="6.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.05;0.95;1" dur="6.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="2.6" fill="#A3E635" opacity="0">
+    <animateMotion path="M40 372 H1080" dur="6.5s" begin="2.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.8;0.8;0" keyTimes="0;0.05;0.95;1" dur="6.5s" begin="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="2.6" fill="#F472B6" opacity="0">
+    <animateMotion path="M1080 372 H40" dur="7.5s" begin="1.1s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.8;0.8;0" keyTimes="0;0.05;0.95;1" dur="7.5s" begin="1.1s" repeatCount="indefinite"/>
+  </circle>
+
+  
+    <path d="M76.0 292 V372" fill="none" stroke="#1B2E47" stroke-width="1.5"/>
+    <circle cx="76.0" cy="292.0" r="2.6" fill="#081120" stroke="#22D3EE" stroke-width="1.2"/>
+    <circle r="2.2" fill="#22D3EE" opacity="0">
+      <animateMotion path="M76.0 292 V372" dur="1.50s" begin="0.00s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.8;1" dur="1.50s" begin="0.00s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M214.3 372 V456" fill="none" stroke="#1B2E47" stroke-width="1.5"/>
+    <circle cx="214.3" cy="456.0" r="2.6" fill="#081120" stroke="#F472B6" stroke-width="1.2"/>
+    <circle r="2.2" fill="#F472B6" opacity="0">
+      <animateMotion path="M214.3 372 V456" dur="1.75s" begin="0.19s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.8;1" dur="1.75s" begin="0.19s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M352.6 292 V372" fill="none" stroke="#1B2E47" stroke-width="1.5"/>
+    <circle cx="352.6" cy="292.0" r="2.6" fill="#081120" stroke="#FBBF24" stroke-width="1.2"/>
+    <circle r="2.2" fill="#FBBF24" opacity="0">
+      <animateMotion path="M352.6 292 V372" dur="2.00s" begin="0.38s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.8;1" dur="2.00s" begin="0.38s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M490.9 372 V456" fill="none" stroke="#1B2E47" stroke-width="1.5"/>
+    <circle cx="490.9" cy="456.0" r="2.6" fill="#081120" stroke="#A3E635" stroke-width="1.2"/>
+    <circle r="2.2" fill="#A3E635" opacity="0">
+      <animateMotion path="M490.9 372 V456" dur="1.50s" begin="0.57s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.8;1" dur="1.50s" begin="0.57s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M629.1 292 V372" fill="none" stroke="#1B2E47" stroke-width="1.5"/>
+    <circle cx="629.1" cy="292.0" r="2.6" fill="#081120" stroke="#22D3EE" stroke-width="1.2"/>
+    <circle r="2.2" fill="#22D3EE" opacity="0">
+      <animateMotion path="M629.1 292 V372" dur="1.75s" begin="0.76s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.8;1" dur="1.75s" begin="0.76s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M767.4 372 V456" fill="none" stroke="#1B2E47" stroke-width="1.5"/>
+    <circle cx="767.4" cy="456.0" r="2.6" fill="#081120" stroke="#F472B6" stroke-width="1.2"/>
+    <circle r="2.2" fill="#F472B6" opacity="0">
+      <animateMotion path="M767.4 372 V456" dur="2.00s" begin="0.95s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.8;1" dur="2.00s" begin="0.95s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M905.7 292 V372" fill="none" stroke="#1B2E47" stroke-width="1.5"/>
+    <circle cx="905.7" cy="292.0" r="2.6" fill="#081120" stroke="#FBBF24" stroke-width="1.2"/>
+    <circle r="2.2" fill="#FBBF24" opacity="0">
+      <animateMotion path="M905.7 292 V372" dur="1.50s" begin="1.14s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.8;1" dur="1.50s" begin="1.14s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M1044.0 372 V456" fill="none" stroke="#1B2E47" stroke-width="1.5"/>
+    <circle cx="1044.0" cy="456.0" r="2.6" fill="#081120" stroke="#A3E635" stroke-width="1.2"/>
+    <circle r="2.2" fill="#A3E635" opacity="0">
+      <animateMotion path="M1044.0 372 V456" dur="1.75s" begin="1.33s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.8;1" dur="1.75s" begin="1.33s" repeatCount="indefinite"/>
+    </circle>
+  
+  <circle cx="76.0" cy="372" r="8" fill="#0A0F18" stroke="#22D3EE" stroke-width="2"/>
+  <circle cx="76.0" cy="372" r="3.2" fill="#22D3EE">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.80s" begin="0.00s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="76.0" cy="372" r="8" fill="none" stroke="#22D3EE" stroke-width="1.2" opacity="0">
+    <animate attributeName="r" values="8;20" dur="2.8s" begin="0.00s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.55;0" dur="2.8s" begin="0.00s" repeatCount="indefinite"/>
+  </circle>
+  <g>
+    <rect x="10.0" y="196" width="132" height="96" rx="10" fill="#080D17" stroke="#1B2638" stroke-opacity="1"/>
+    <rect x="11.0" y="197" width="130" height="94" rx="9" fill="url(#cardGrad)"/>
+    <rect x="10.0" y="196" width="132" height="2" rx="1" fill="#22D3EE" opacity="0.55"/>
+    <path d="M18.0 208V203h5" fill="none" stroke="#22D3EE" stroke-opacity="0.35"/>
+    <text x="20.0" y="217" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="7.2" letter-spacing="1" fill="#22D3EE">AUG 2022 – AUG 2026</text>
+    <circle cx="130.0" cy="213" r="2.5" fill="#22D3EE">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.5s" begin="0.0s" repeatCount="indefinite"/>
+    </circle>
+    <text x="20.0" y="241" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.2" fill="#E6EDF3">B.TECH · CSE</text>
+    <text x="20.0" y="258" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" letter-spacing="0.9" fill="#22D3EE">JKLU JAIPUR</text>
+    <text x="20.0" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="6.8" letter-spacing="0.8" fill="#7D8B9E">FOUNDATION</text>
+  </g>
+  <circle cx="214.3" cy="372" r="8" fill="#0A0F18" stroke="#F472B6" stroke-width="2"/>
+  <circle cx="214.3" cy="372" r="3.2" fill="#F472B6">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.95s" begin="0.20s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="214.3" cy="372" r="8" fill="none" stroke="#F472B6" stroke-width="1.2" opacity="0">
+    <animate attributeName="r" values="8;20" dur="2.8s" begin="0.35s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.55;0" dur="2.8s" begin="0.35s" repeatCount="indefinite"/>
+  </circle>
+  <g>
+    <rect x="148.3" y="456" width="132" height="96" rx="10" fill="#080D17" stroke="#1B2638" stroke-opacity="1"/>
+    <rect x="149.3" y="457" width="130" height="94" rx="9" fill="url(#cardGrad)"/>
+    <rect x="148.3" y="456" width="132" height="2" rx="1" fill="#F472B6" opacity="0.55"/>
+    <path d="M156.3 468V463h5" fill="none" stroke="#F472B6" stroke-opacity="0.35"/>
+    <text x="158.3" y="477" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="7.2" letter-spacing="1" fill="#F472B6">MAY – JUL 2024</text>
+    <circle cx="268.3" cy="473" r="2.5" fill="#F472B6">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.9s" begin="0.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="158.3" y="501" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.2" fill="#E6EDF3">ASSOC. SW INTERN</text>
+    <text x="158.3" y="518" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" letter-spacing="0.9" fill="#F472B6">BRUDITE</text>
+    <text x="158.3" y="536" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="6.8" letter-spacing="0.8" fill="#7D8B9E">VOIP · AWS LAMBDA</text>
+  </g>
+  <circle cx="352.6" cy="372" r="8" fill="#0A0F18" stroke="#FBBF24" stroke-width="2"/>
+  <circle cx="352.6" cy="372" r="3.2" fill="#FBBF24">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.10s" begin="0.40s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="352.6" cy="372" r="8" fill="none" stroke="#FBBF24" stroke-width="1.2" opacity="0">
+    <animate attributeName="r" values="8;20" dur="2.8s" begin="0.70s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.55;0" dur="2.8s" begin="0.70s" repeatCount="indefinite"/>
+  </circle>
+  <g>
+    <rect x="286.6" y="196" width="132" height="96" rx="10" fill="#080D17" stroke="#1B2638" stroke-opacity="1"/>
+    <rect x="287.6" y="197" width="130" height="94" rx="9" fill="url(#cardGrad)"/>
+    <rect x="286.6" y="196" width="132" height="2" rx="1" fill="#FBBF24" opacity="0.55"/>
+    <path d="M294.6 208V203h5" fill="none" stroke="#FBBF24" stroke-opacity="0.35"/>
+    <text x="296.6" y="217" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="7.2" letter-spacing="1" fill="#FBBF24">JUL 2024 – DEC 2025</text>
+    <circle cx="406.6" cy="213" r="2.5" fill="#FBBF24">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.2s" begin="0.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="296.6" y="241" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.2" fill="#E6EDF3">TEACHING ASST.</text>
+    <text x="296.6" y="258" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" letter-spacing="0.9" fill="#FBBF24">JKLU JAIPUR</text>
+    <text x="296.6" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="6.8" letter-spacing="0.8" fill="#7D8B9E">DSA · CONTESTS</text>
+  </g>
+  <circle cx="490.9" cy="372" r="8" fill="#0A0F18" stroke="#A3E635" stroke-width="2"/>
+  <circle cx="490.9" cy="372" r="3.2" fill="#A3E635">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.25s" begin="0.60s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="490.9" cy="372" r="8" fill="none" stroke="#A3E635" stroke-width="1.2" opacity="0">
+    <animate attributeName="r" values="8;20" dur="2.8s" begin="1.05s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.55;0" dur="2.8s" begin="1.05s" repeatCount="indefinite"/>
+  </circle>
+  <g>
+    <rect x="424.9" y="456" width="132" height="96" rx="10" fill="#080D17" stroke="#1B2638" stroke-opacity="1"/>
+    <rect x="425.9" y="457" width="130" height="94" rx="9" fill="url(#cardGrad)"/>
+    <rect x="424.9" y="456" width="132" height="2" rx="1" fill="#A3E635" opacity="0.55"/>
+    <path d="M432.9 468V463h5" fill="none" stroke="#A3E635" stroke-opacity="0.35"/>
+    <text x="434.9" y="477" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="7.2" letter-spacing="1" fill="#A3E635">MAY – JUL 2025</text>
+    <circle cx="544.9" cy="473" r="2.5" fill="#A3E635">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.5s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="434.9" y="501" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.2" fill="#E6EDF3">DATA SCIENCE INTERN</text>
+    <text x="434.9" y="518" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" letter-spacing="0.9" fill="#A3E635">CELEBAL</text>
+    <text x="434.9" y="536" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="6.8" letter-spacing="0.8" fill="#7D8B9E">RAG · LLM · TUBEGPT</text>
+  </g>
+  <circle cx="629.1" cy="372" r="8" fill="#0A0F18" stroke="#22D3EE" stroke-width="2"/>
+  <circle cx="629.1" cy="372" r="3.2" fill="#22D3EE">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.40s" begin="0.80s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="629.1" cy="372" r="8" fill="none" stroke="#22D3EE" stroke-width="1.2" opacity="0">
+    <animate attributeName="r" values="8;20" dur="2.8s" begin="1.40s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.55;0" dur="2.8s" begin="1.40s" repeatCount="indefinite"/>
+  </circle>
+  <g>
+    <rect x="563.1" y="196" width="132" height="96" rx="10" fill="#080D17" stroke="#1B2638" stroke-opacity="1"/>
+    <rect x="564.1" y="197" width="130" height="94" rx="9" fill="url(#cardGrad)"/>
+    <rect x="563.1" y="196" width="132" height="2" rx="1" fill="#22D3EE" opacity="0.55"/>
+    <path d="M571.1 208V203h5" fill="none" stroke="#22D3EE" stroke-opacity="0.35"/>
+    <text x="573.1" y="217" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="7.2" letter-spacing="1" fill="#22D3EE">JUN – JUL 2025</text>
+    <circle cx="683.1" cy="213" r="2.5" fill="#22D3EE">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.5s" begin="0.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="573.1" y="241" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.2" fill="#E6EDF3">AI INTERN</text>
+    <text x="573.1" y="258" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" letter-spacing="0.9" fill="#22D3EE">EDUNET FOUNDATION</text>
+    <text x="573.1" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="6.8" letter-spacing="0.8" fill="#7D8B9E">CNN · 91.97% ACC</text>
+  </g>
+  <circle cx="767.4" cy="372" r="8" fill="#0A0F18" stroke="#F472B6" stroke-width="2"/>
+  <circle cx="767.4" cy="372" r="3.2" fill="#F472B6">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.55s" begin="1.00s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="767.4" cy="372" r="8" fill="none" stroke="#F472B6" stroke-width="1.2" opacity="0">
+    <animate attributeName="r" values="8;20" dur="2.8s" begin="1.75s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.55;0" dur="2.8s" begin="1.75s" repeatCount="indefinite"/>
+  </circle>
+  <g>
+    <rect x="701.4" y="456" width="132" height="96" rx="10" fill="#080D17" stroke="#1B2638" stroke-opacity="1"/>
+    <rect x="702.4" y="457" width="130" height="94" rx="9" fill="url(#cardGrad)"/>
+    <rect x="701.4" y="456" width="132" height="2" rx="1" fill="#F472B6" opacity="0.55"/>
+    <path d="M709.4 468V463h5" fill="none" stroke="#F472B6" stroke-opacity="0.35"/>
+    <text x="711.4" y="477" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="7.2" letter-spacing="1" fill="#F472B6">JUL – OCT 2025</text>
+    <circle cx="821.4" cy="473" r="2.5" fill="#F472B6">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.9s" begin="1.0s" repeatCount="indefinite"/>
+    </circle>
+    <text x="711.4" y="501" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.2" fill="#E6EDF3">OPEN SOURCE</text>
+    <text x="711.4" y="518" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" letter-spacing="0.9" fill="#F472B6">GSSOC</text>
+    <text x="711.4" y="536" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="6.8" letter-spacing="0.8" fill="#7D8B9E">PROJECT ADMIN</text>
+  </g>
+  <circle cx="905.7" cy="372" r="8" fill="#0A0F18" stroke="#FBBF24" stroke-width="2"/>
+  <circle cx="905.7" cy="372" r="3.2" fill="#FBBF24">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.70s" begin="1.20s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="905.7" cy="372" r="8" fill="none" stroke="#FBBF24" stroke-width="1.2" opacity="0">
+    <animate attributeName="r" values="8;20" dur="2.8s" begin="2.10s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.55;0" dur="2.8s" begin="2.10s" repeatCount="indefinite"/>
+  </circle>
+  <g>
+    <rect x="839.7" y="196" width="132" height="96" rx="10" fill="#080D17" stroke="#1B2638" stroke-opacity="1"/>
+    <rect x="840.7" y="197" width="130" height="94" rx="9" fill="url(#cardGrad)"/>
+    <rect x="839.7" y="196" width="132" height="2" rx="1" fill="#FBBF24" opacity="0.55"/>
+    <path d="M847.7 208V203h5" fill="none" stroke="#FBBF24" stroke-opacity="0.35"/>
+    <text x="849.7" y="217" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="7.2" letter-spacing="1" fill="#FBBF24">AUG – OCT 2025</text>
+    <circle cx="959.7" cy="213" r="2.5" fill="#FBBF24">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.2s" begin="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="849.7" y="241" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.2" fill="#E6EDF3">AI INTERN</text>
+    <text x="849.7" y="258" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" letter-spacing="0.9" fill="#FBBF24">INFOSYS SPRINGBOARD</text>
+    <text x="849.7" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="6.8" letter-spacing="0.8" fill="#7D8B9E">APPLIED AI</text>
+  </g>
+  <circle cx="1044.0" cy="372" r="8" fill="#0A0F18" stroke="#A3E635" stroke-width="2"/>
+  <circle cx="1044.0" cy="372" r="3.2" fill="#A3E635">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.85s" begin="1.40s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1044.0" cy="372" r="8" fill="none" stroke="#A3E635" stroke-width="1.2" opacity="0">
+    <animate attributeName="r" values="8;20" dur="2.8s" begin="2.45s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.55;0" dur="2.8s" begin="2.45s" repeatCount="indefinite"/>
+  </circle>
+  <g>
+    <rect x="978.0" y="456" width="132" height="96" rx="10" fill="#080D17" stroke="#A3E635" stroke-opacity="0.75" stroke-width="1.4"/>
+    <rect x="979.0" y="457" width="130" height="94" rx="9" fill="url(#cardGrad)"/>
+    <rect x="978.0" y="456" width="132" height="2" rx="1" fill="#A3E635" opacity="0.55"/>
+    <path d="M986.0 468V463h5" fill="none" stroke="#A3E635" stroke-opacity="0.35"/>
+    <text x="988.0" y="477" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="7.2" letter-spacing="1" fill="#A3E635">JAN 2026 – NOW</text>
+    <circle cx="1098.0" cy="473" r="2.5" fill="#A3E635">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.5s" begin="1.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="988.0" y="501" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.2" fill="#E6EDF3">SDE-1</text>
+    <text x="988.0" y="518" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" letter-spacing="0.9" fill="#A3E635">PRODUKTIV.AI</text>
+    <text x="988.0" y="536" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="6.8" letter-spacing="0.8" fill="#7D8B9E">AI GOVERNANCE</text>
+  </g>
+  <g>
+    <rect x="978.0" y="456" width="132" height="96" rx="10" fill="none" stroke="#A3E635" stroke-width="1.4" opacity="0.9">
+      <animate attributeName="opacity" values="0.9;0.35;0.9" dur="2.4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1068.0" y="464" width="34" height="15" rx="4" fill="#A3E635" opacity="0.9"/>
+    <text x="1085.0" y="474.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="6.5" font-weight="700" letter-spacing="1" fill="#05070D">NOW</text>
+  </g>
+
+  <!-- panels -->
+  
+  <g>
+    <rect x="48" y="580" width="602" height="226" rx="12" fill="#080D17" stroke="#1B2638"/>
+    <rect x="49" y="581" width="600" height="224" rx="11" fill="url(#cardGrad)"/>
+    <rect x="48" y="580" width="602" height="2" rx="1" fill="#FBBF24" opacity="0.65"/>
+    <path d="M58 594V588h6" fill="none" stroke="#FBBF24" stroke-opacity="0.4"/>
+    <path d="M640 792V798h-6" fill="none" stroke="#FBBF24" stroke-opacity="0.4"/>
+    <text x="632" y="596" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" letter-spacing="1.6" fill="#3F4C60">A</text>
+    <rect x="66" y="598" width="46" height="46" rx="11" fill="#0B1322" stroke="#FBBF24" stroke-opacity="0.42"/>
+    <text x="126" y="619" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="800" letter-spacing="1.4" fill="#E6EDF3">HACKS</text>
+    <text x="126" y="636" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" letter-spacing="1.3" fill="#FBBF24">PODIUM FINISHES · 2 WINS</text>
+    <path d="M66 654 H632" stroke="#16202F"/>
+    <circle cx="632" cy="654" r="1.8" fill="#FBBF24" opacity="0.7"/>
+  </g>
+    <g transform="translate(89,621)" fill="none" stroke="#FBBF24" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-10 -12 H10 V-2 C10 6 5 10 0 10 C-5 10 -10 6 -10 -2 Z" fill="#0B1322"/>
+      <path d="M-10 -8 H-15 C-16 -2 -13 2 -9 3"/>
+      <path d="M10 -8 H15 C16 -2 13 2 9 3"/>
+      <path d="M0 10 V16"/>
+      <rect x="-8" y="16" width="16" height="4" rx="1.5" fill="#0B1322"/>
+      <path d="M0 -6 l1.8 3.6 4 .6 -2.9 2.8 .7 4 -3.6 -1.9 -3.6 1.9 .7 -4 -2.9 -2.8 4 -.6 Z" fill="#FBBF24" stroke="none" opacity="0.85"/>
+    </g>
+  <g>
+    <rect x="66" y="668" width="274" height="120" rx="10" fill="#0A101B" stroke="#FBBF24" stroke-opacity="0.32"/>
+    <rect x="66" y="668" width="274" height="2" rx="1" fill="#FBBF24" opacity="0.45"/>
+    <path d="M76 680V676h5" fill="none" stroke="#FBBF24" stroke-opacity="0.35"/>
+    <circle cx="108" cy="728.0" r="26" fill="none" stroke="#FBBF24" stroke-width="1.2" opacity="0">
+      <animate attributeName="r" values="26;40" dur="2.8s" begin="0.0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;0" dur="2.8s" begin="0.0s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="108" cy="728.0" r="26" fill="url(#goldGrad)" stroke="#FBBF24" stroke-opacity="0.7"/>
+    <circle cx="108" cy="728.0" r="21" fill="none" stroke="#05070D" stroke-opacity="0.35" stroke-dasharray="2 4"/>
+    <text x="108" y="738.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#05070D">1</text>
+    <text x="150" y="698" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="700" letter-spacing="2" fill="#FBBF24">1ST PLACE</text>
+    <text x="150" y="724" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="800" letter-spacing="0.8" fill="#E6EDF3">HACKCRUX</text>
+    <text x="150" y="744" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.2" letter-spacing="1.1" fill="#8A99AD">GDN LNMIIT</text>
+    <rect x="150" y="754" width="152" height="22" rx="5" fill="#FBBF24" fill-opacity="0.1" stroke="#FBBF24" stroke-opacity="0.4"/>
+    <text x="162" y="768.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="7.5" letter-spacing="1.2" fill="#FBBF24">AI DIGITAL TWIN</text>
+    <!-- sparkles -->
+    <circle cx="316" cy="690" r="1.6" fill="#FBBF24" opacity="0.7">
+      <animate attributeName="opacity" values="0.7;0.1;0.7" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="298" cy="704" r="1.2" fill="#FBBF24" opacity="0.4">
+      <animate attributeName="opacity" values="0.4;0.9;0.4" dur="1.9s" begin="0.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g>
+    <rect x="358" y="668" width="274" height="120" rx="10" fill="#0A101B" stroke="#FB923C" stroke-opacity="0.32"/>
+    <rect x="358" y="668" width="274" height="2" rx="1" fill="#FB923C" opacity="0.45"/>
+    <path d="M368 680V676h5" fill="none" stroke="#FB923C" stroke-opacity="0.35"/>
+    <circle cx="400" cy="728.0" r="26" fill="none" stroke="#FB923C" stroke-width="1.2" opacity="0">
+      <animate attributeName="r" values="26;40" dur="2.8s" begin="0.7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;0" dur="2.8s" begin="0.7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="400" cy="728.0" r="26" fill="url(#bronzeGrad)" stroke="#FB923C" stroke-opacity="0.7"/>
+    <circle cx="400" cy="728.0" r="21" fill="none" stroke="#05070D" stroke-opacity="0.35" stroke-dasharray="2 4"/>
+    <text x="400" y="738.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#05070D">3</text>
+    <text x="442" y="698" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="700" letter-spacing="2" fill="#FB923C">3RD PLACE</text>
+    <text x="442" y="724" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="800" letter-spacing="0.8" fill="#E6EDF3">FORMIDIUM</text>
+    <text x="442" y="744" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.2" letter-spacing="1.1" fill="#8A99AD">HACKATHON · ₹50,000</text>
+    <rect x="442" y="754" width="152" height="22" rx="5" fill="#FB923C" fill-opacity="0.1" stroke="#FB923C" stroke-opacity="0.4"/>
+    <text x="454" y="768.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="7.5" letter-spacing="1.2" fill="#FB923C">FINTECH INVOICING</text>
+    <!-- sparkles -->
+    <circle cx="608" cy="690" r="1.6" fill="#FB923C" opacity="0.7">
+      <animate attributeName="opacity" values="0.7;0.1;0.7" dur="2.7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="590" cy="704" r="1.2" fill="#FB923C" opacity="0.4">
+      <animate attributeName="opacity" values="0.4;0.9;0.4" dur="2.3s" begin="0.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <g>
+    <rect x="670" y="580" width="402" height="226" rx="12" fill="#080D17" stroke="#1B2638"/>
+    <rect x="671" y="581" width="400" height="224" rx="11" fill="url(#cardGrad)"/>
+    <rect x="670" y="580" width="402" height="2" rx="1" fill="#A3E635" opacity="0.65"/>
+    <path d="M680 594V588h6" fill="none" stroke="#A3E635" stroke-opacity="0.4"/>
+    <path d="M1062 792V798h-6" fill="none" stroke="#A3E635" stroke-opacity="0.4"/>
+    <text x="1054" y="596" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" letter-spacing="1.6" fill="#3F4C60">B</text>
+    <rect x="688" y="598" width="46" height="46" rx="11" fill="#0B1322" stroke="#A3E635" stroke-opacity="0.42"/>
+    <text x="748" y="619" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="800" letter-spacing="1.4" fill="#E6EDF3">LEETCODE</text>
+    <text x="748" y="636" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" letter-spacing="1.3" fill="#A3E635">900+ SOLVED · CONSISTENT GRIND</text>
+    <path d="M688 654 H1054" stroke="#16202F"/>
+    <circle cx="1054" cy="654" r="1.8" fill="#A3E635" opacity="0.7"/>
+  </g>
+    <g transform="translate(711,621)" fill="none" stroke="#A3E635" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-8 -10 L-16 0 L-8 10"/>
+      <path d="M8 -10 L16 0 L8 10"/>
+      <path d="M3 -12 L-3 12"/>
+    </g>
+  <text x="692" y="728" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1" fill="url(#lcGrad)">900+</text>
+  <text x="694" y="748" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" letter-spacing="1.8" fill="#8A99AD">PROBLEMS SOLVED</text>
+  <rect x="694" y="758" width="140" height="3" rx="1.5" fill="#16202F"/>
+  <rect x="694" y="758" width="120" height="3" rx="1.5" fill="url(#lcGrad)" opacity="0.9">
+    <animate attributeName="opacity" values="0.9;0.35;0.9" dur="2.6s" repeatCount="indefinite"/>
+  </rect>
+  
+    <rect x="694" y="782" width="44" height="18" rx="4" fill="#0A101B" stroke="#A3E635" stroke-opacity="0.35"/>
+    <text x="716" y="794.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="6.8" letter-spacing="0.9" fill="#A3E635">DSA</text>
+    <rect x="756" y="782" width="50" height="18" rx="4" fill="#0A101B" stroke="#22D3EE" stroke-opacity="0.35"/>
+    <text x="781" y="794.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="6.8" letter-spacing="0.9" fill="#22D3EE">GRAPHS</text>
+    <rect x="818" y="782" width="44" height="18" rx="4" fill="#0A101B" stroke="#FBBF24" stroke-opacity="0.35"/>
+    <text x="840" y="794.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="6.8" letter-spacing="0.9" fill="#FBBF24">DP</text>
+    <rect x="880" y="782" width="50" height="18" rx="4" fill="#0A101B" stroke="#F472B6" stroke-opacity="0.35"/>
+    <text x="905" y="794.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="6.8" letter-spacing="0.9" fill="#F472B6">TREES</text>
+  
+    <rect x="884" y="670" width="12" height="12" rx="2.5" fill="#FBBF24" opacity="0.65">
+      <animate attributeName="opacity" values="0.65;0.2;0.65" dur="3.4s" begin="0.0s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="900" y="670" width="12" height="12" rx="2.5" fill="#A3E635" opacity="0.85">
+      <animate attributeName="opacity" values="0.85;0.2;0.85" dur="2.8s" begin="0.08s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="916" y="670" width="12" height="12" rx="2.5" fill="#16202F" opacity="1.0">
+      <animate attributeName="opacity" values="1.0;0.2;1.0" dur="3.4s" begin="0.16s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="932" y="670" width="12" height="12" rx="2.5" fill="#FBBF24" opacity="0.65">
+      <animate attributeName="opacity" values="0.65;0.2;0.65" dur="3.4s" begin="0.24s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="948" y="670" width="12" height="12" rx="2.5" fill="#FBBF24" opacity="0.85">
+      <animate attributeName="opacity" values="0.85;0.2;0.85" dur="3.4s" begin="0.32s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="964" y="670" width="12" height="12" rx="2.5" fill="#FBBF24" opacity="1.0">
+      <animate attributeName="opacity" values="1.0;0.2;1.0" dur="2.8s" begin="0.4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="980" y="670" width="12" height="12" rx="2.5" fill="#A3E635" opacity="0.45">
+      <animate attributeName="opacity" values="0.45;0.2;0.45" dur="2.8s" begin="0.48s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="996" y="670" width="12" height="12" rx="2.5" fill="#22D3EE" opacity="0.85">
+      <animate attributeName="opacity" values="0.85;0.2;0.85" dur="3.4s" begin="0.56s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1012" y="670" width="12" height="12" rx="2.5" fill="#22D3EE" opacity="0.45">
+      <animate attributeName="opacity" values="0.45;0.2;0.45" dur="3.4s" begin="0.64s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1028" y="670" width="12" height="12" rx="2.5" fill="#FBBF24" opacity="1.0">
+      <animate attributeName="opacity" values="1.0;0.2;1.0" dur="2.8s" begin="0.72s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="884" y="686" width="12" height="12" rx="2.5" fill="#A3E635" opacity="0.65">
+      <animate attributeName="opacity" values="0.65;0.2;0.65" dur="2.2s" begin="0.08s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="900" y="686" width="12" height="12" rx="2.5" fill="#A3E635" opacity="0.85">
+      <animate attributeName="opacity" values="0.85;0.2;0.85" dur="2.8s" begin="0.16s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="916" y="686" width="12" height="12" rx="2.5" fill="#A3E635" opacity="0.45">
+      <animate attributeName="opacity" values="0.45;0.2;0.45" dur="3.4s" begin="0.24s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="932" y="686" width="12" height="12" rx="2.5" fill="#A3E635" opacity="0.45">
+      <animate attributeName="opacity" values="0.45;0.2;0.45" dur="3.4s" begin="0.32s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="948" y="686" width="12" height="12" rx="2.5" fill="#A3E635" opacity="0.65">
+      <animate attributeName="opacity" values="0.65;0.2;0.65" dur="3.4s" begin="0.4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="964" y="686" width="12" height="12" rx="2.5" fill="#A3E635" opacity="0.85">
+      <animate attributeName="opacity" values="0.85;0.2;0.85" dur="2.2s" begin="0.48s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="980" y="686" width="12" height="12" rx="2.5" fill="#A3E635" opacity="0.85">
+      <animate attributeName="opacity" values="0.85;0.2;0.85" dur="3.4s" begin="0.56s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="996" y="686" width="12" height="12" rx="2.5" fill="#22D3EE" opacity="1.0">
+      <animate attributeName="opacity" values="1.0;0.2;1.0" dur="2.2s" begin="0.64s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1012" y="686" width="12" height="12" rx="2.5" fill="#16202F" opacity="1.0">
+      <animate attributeName="opacity" values="1.0;0.2;1.0" dur="2.2s" begin="0.72s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1028" y="686" width="12" height="12" rx="2.5" fill="#A3E635" opacity="0.85">
+      <animate attributeName="opacity" values="0.85;0.2;0.85" dur="3.4s" begin="0.8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="884" y="702" width="12" height="12" rx="2.5" fill="#16202F" opacity="1.0">
+      <animate attributeName="opacity" values="1.0;0.2;1.0" dur="3.4s" begin="0.16s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="900" y="702" width="12" height="12" rx="2.5" fill="#FBBF24" opacity="0.45">
+      <animate attributeName="opacity" values="0.45;0.2;0.45" dur="2.2s" begin="0.24s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="916" y="702" width="12" height="12" rx="2.5" fill="#A3E635" opacity="0.45">
+      <animate attributeName="opacity" values="0.45;0.2;0.45" dur="2.2s" begin="0.32s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="932" y="702" width="12" height="12" rx="2.5" fill="#A3E635" opacity="0.45">
+      <animate attributeName="opacity" values="0.45;0.2;0.45" dur="2.2s" begin="0.4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="948" y="702" width="12" height="12" rx="2.5" fill="#22D3EE" opacity="0.85">
+      <animate attributeName="opacity" values="0.85;0.2;0.85" dur="2.8s" begin="0.48s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="964" y="702" width="12" height="12" rx="2.5" fill="#A3E635" opacity="0.65">
+      <animate attributeName="opacity" values="0.65;0.2;0.65" dur="3.4s" begin="0.56s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="980" y="702" width="12" height="12" rx="2.5" fill="#16202F" opacity="1.0">
+      <animate attributeName="opacity" values="1.0;0.2;1.0" dur="2.8s" begin="0.64s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="996" y="702" width="12" height="12" rx="2.5" fill="#22D3EE" opacity="1.0">
+      <animate attributeName="opacity" values="1.0;0.2;1.0" dur="2.8s" begin="0.72s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1012" y="702" width="12" height="12" rx="2.5" fill="#FBBF24" opacity="1.0">
+      <animate attributeName="opacity" values="1.0;0.2;1.0" dur="2.8s" begin="0.8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1028" y="702" width="12" height="12" rx="2.5" fill="#22D3EE" opacity="0.45">
+      <animate attributeName="opacity" values="0.45;0.2;0.45" dur="2.2s" begin="0.88s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="884" y="718" width="12" height="12" rx="2.5" fill="#22D3EE" opacity="1.0">
+      <animate attributeName="opacity" values="1.0;0.2;1.0" dur="2.8s" begin="0.24s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="900" y="718" width="12" height="12" rx="2.5" fill="#A3E635" opacity="0.45">
+      <animate attributeName="opacity" values="0.45;0.2;0.45" dur="3.4s" begin="0.32s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="916" y="718" width="12" height="12" rx="2.5" fill="#A3E635" opacity="0.45">
+      <animate attributeName="opacity" values="0.45;0.2;0.45" dur="3.4s" begin="0.4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="932" y="718" width="12" height="12" rx="2.5" fill="#16202F" opacity="1.0">
+      <animate attributeName="opacity" values="1.0;0.2;1.0" dur="2.8s" begin="0.48s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="948" y="718" width="12" height="12" rx="2.5" fill="#16202F" opacity="1.0">
+      <animate attributeName="opacity" values="1.0;0.2;1.0" dur="2.8s" begin="0.56s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="964" y="718" width="12" height="12" rx="2.5" fill="#16202F" opacity="1.0">
+      <animate attributeName="opacity" values="1.0;0.2;1.0" dur="2.2s" begin="0.64s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="980" y="718" width="12" height="12" rx="2.5" fill="#22D3EE" opacity="1.0">
+      <animate attributeName="opacity" values="1.0;0.2;1.0" dur="2.2s" begin="0.72s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="996" y="718" width="12" height="12" rx="2.5" fill="#16202F" opacity="1.0">
+      <animate attributeName="opacity" values="1.0;0.2;1.0" dur="2.2s" begin="0.8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1012" y="718" width="12" height="12" rx="2.5" fill="#FBBF24" opacity="0.85">
+      <animate attributeName="opacity" values="0.85;0.2;0.85" dur="2.8s" begin="0.88s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1028" y="718" width="12" height="12" rx="2.5" fill="#A3E635" opacity="1.0">
+      <animate attributeName="opacity" values="1.0;0.2;1.0" dur="3.4s" begin="0.96s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="884" y="734" width="12" height="12" rx="2.5" fill="#22D3EE" opacity="0.85">
+      <animate attributeName="opacity" values="0.85;0.2;0.85" dur="2.8s" begin="0.32s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="900" y="734" width="12" height="12" rx="2.5" fill="#FBBF24" opacity="1.0">
+      <animate attributeName="opacity" values="1.0;0.2;1.0" dur="2.8s" begin="0.4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="916" y="734" width="12" height="12" rx="2.5" fill="#A3E635" opacity="1.0">
+      <animate attributeName="opacity" values="1.0;0.2;1.0" dur="2.8s" begin="0.48s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="932" y="734" width="12" height="12" rx="2.5" fill="#A3E635" opacity="0.65">
+      <animate attributeName="opacity" values="0.65;0.2;0.65" dur="2.2s" begin="0.56s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="948" y="734" width="12" height="12" rx="2.5" fill="#A3E635" opacity="0.85">
+      <animate attributeName="opacity" values="0.85;0.2;0.85" dur="3.4s" begin="0.64s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="964" y="734" width="12" height="12" rx="2.5" fill="#A3E635" opacity="0.65">
+      <animate attributeName="opacity" values="0.65;0.2;0.65" dur="3.4s" begin="0.72s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="980" y="734" width="12" height="12" rx="2.5" fill="#A3E635" opacity="1.0">
+      <animate attributeName="opacity" values="1.0;0.2;1.0" dur="2.8s" begin="0.8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="996" y="734" width="12" height="12" rx="2.5" fill="#A3E635" opacity="0.85">
+      <animate attributeName="opacity" values="0.85;0.2;0.85" dur="3.4s" begin="0.88s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1012" y="734" width="12" height="12" rx="2.5" fill="#16202F" opacity="1.0">
+      <animate attributeName="opacity" values="1.0;0.2;1.0" dur="3.4s" begin="0.96s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1028" y="734" width="12" height="12" rx="2.5" fill="#A3E635" opacity="0.45">
+      <animate attributeName="opacity" values="0.45;0.2;0.45" dur="2.2s" begin="1.04s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="884" y="750" width="12" height="12" rx="2.5" fill="#22D3EE" opacity="0.45">
+      <animate attributeName="opacity" values="0.45;0.2;0.45" dur="2.8s" begin="0.4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="900" y="750" width="12" height="12" rx="2.5" fill="#FBBF24" opacity="0.45">
+      <animate attributeName="opacity" values="0.45;0.2;0.45" dur="3.4s" begin="0.48s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="916" y="750" width="12" height="12" rx="2.5" fill="#A3E635" opacity="0.65">
+      <animate attributeName="opacity" values="0.65;0.2;0.65" dur="2.2s" begin="0.56s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="932" y="750" width="12" height="12" rx="2.5" fill="#A3E635" opacity="0.45">
+      <animate attributeName="opacity" values="0.45;0.2;0.45" dur="2.2s" begin="0.64s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="948" y="750" width="12" height="12" rx="2.5" fill="#16202F" opacity="1.0">
+      <animate attributeName="opacity" values="1.0;0.2;1.0" dur="2.2s" begin="0.72s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="964" y="750" width="12" height="12" rx="2.5" fill="#FBBF24" opacity="1.0">
+      <animate attributeName="opacity" values="1.0;0.2;1.0" dur="3.4s" begin="0.8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="980" y="750" width="12" height="12" rx="2.5" fill="#16202F" opacity="1.0">
+      <animate attributeName="opacity" values="1.0;0.2;1.0" dur="2.8s" begin="0.88s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="996" y="750" width="12" height="12" rx="2.5" fill="#A3E635" opacity="0.65">
+      <animate attributeName="opacity" values="0.65;0.2;0.65" dur="2.8s" begin="0.96s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1012" y="750" width="12" height="12" rx="2.5" fill="#A3E635" opacity="0.45">
+      <animate attributeName="opacity" values="0.45;0.2;0.45" dur="2.2s" begin="1.04s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1028" y="750" width="12" height="12" rx="2.5" fill="#22D3EE" opacity="0.45">
+      <animate attributeName="opacity" values="0.45;0.2;0.45" dur="2.2s" begin="1.12s" repeatCount="indefinite"/>
+    </rect>
+  <circle cx="988" cy="790" r="2.6" fill="#A3E635">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="1040" y="793" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="7.2" letter-spacing="1.2" fill="#8A99AD">ACCEPTED</text>
+  <text x="1038" y="664" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="7" letter-spacing="1.4" fill="#3F4C60">LIVE HEATMAP</text>
+
+  <!-- bottom bar -->
+  <path d="M48 836H1072" stroke="#16202F"/>
+  <rect x="832" y="835.4" width="240" height="1.6" fill="url(#barFrame)" opacity="0.7"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="2.2">
+    <text x="48" y="862" fill="#4C5A70">© 2026 ADHIRAJ.EXE · JAIPUR, IN</text>
+    <text x="560" y="862" text-anchor="middle" fill="#8A99AD">◆ BEAT YESTERDAY · SHIP RELIABLE AI ◆</text>
+    <text x="1072" y="862" text-anchor="end" fill="#A3E635">NEURAL LINK
+      <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+    </text>
+    <circle cx="966" cy="858.5" r="3" fill="#A3E635">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <rect width="1120" height="880" fill="url(#vig)"/>
+  <rect x="0" y="-24" width="1120" height="24" fill="url(#scanMove)" opacity="0.16">
+    <animate attributeName="y" values="-24;880" dur="9s" repeatCount="indefinite"/>
+  </rect>
+</svg>

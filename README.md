@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <img src="./assets/journey.svg" alt="Adhiraj Singh — The Journey: B.Tech at JKLU, internships at Brudite, Celebal, Edunet and Infosys Springboard, GSSoC, Teaching Assistant at JKLU, SDE-1 at Produktiv.ai, hackathon wins and 900+ LeetCode solved" width="100%" />
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/akathedeveloper/"><img src="https://img.shields.io/badge/LINKEDIN-0A0E17?style=for-the-badge&amp;logo=linkedin&amp;logoColor=22D3EE" alt="LinkedIn" /></a>
   <a href="https://akathedeveloper.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-0A0E17?style=for-the-badge&amp;logo=vercel&amp;logoColor=A3E635" alt="Portfolio" /></a>
   <a href="https://github.com/akathedeveloper"><img src="https://img.shields.io/badge/GITHUB-0A0E17?style=for-the-badge&amp;logo=github&amp;logoColor=F472B6" alt="GitHub" /></a>
